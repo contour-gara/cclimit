@@ -1,6 +1,6 @@
 [tools]
-cargo-release = "1.1.6"
-rust = { version = "1.99.0", components = ["rustfmt", "clippy"] }
+cargo-release = "1.1.7"
+rust = { version = "1.100.1", components = ["rustfmt", "clippy"] }
 
 [tasks]
 test = "cargo test"
